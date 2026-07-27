@@ -1,0 +1,6 @@
+{
+  "name": "AZ Interior Associates",
+  "description": "Client & Vendor site progress tracking, drawing portal with screenshot protection, and portfolio app for AZ Interior Associates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
